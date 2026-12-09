@@ -976,3 +976,7 @@ Further device support has been made with the assistance of users. Please consid
 - [meeowgler](https://github.com/meeowgler) for contributing support for EA dual zone car fridge.
 - [hudsonbrendon](https://github.com/hudsonbrendon) for contributing support for Ekaza EKAV-T229Z door lock.
 - [tarzan77cz](https://github.com/tarzan77cz) for contributing support for MG2-6HW breathing mmWave radar.
+- [oterpoter](https://github.com/oterpoter) for contributing support for Vantes Fresh Air Display ventilation.
+- [alex-taylor](https://github.com/alex-taylor) for contributing support for Amberglo Media Wall fireplace.
+- [andrewreid](https://github.com/andrewreid) for contributing support for Brilliant 22629/06 60W RGB+W combi controller.
+- [tstirrat](https://github.com/tstirrat) for contributing improvements to Brilliant 22629/06 RGB+W controller.

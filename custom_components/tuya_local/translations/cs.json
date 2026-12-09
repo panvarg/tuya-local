@@ -126,6 +126,12 @@
             }
         }
     },
+    "issues": {
+        "deprecated_camera_platform": {
+            "title": "Platforma Tuya Local camera je zastaralá",
+            "description": "Platforma Tuya Local camera je zastaralá a bude odstraněna v budoucí verzi. Změňte prosím konfiguraci {config_filename} tak, aby používala samostatné nízkoúrovňové entity pro každé ovládání (přepínač, výběr, událost atd.)."
+        }
+    },
     "entity": {
         "binary_sensor": {
             "direction": {
@@ -353,6 +359,19 @@
                             "smart": "Chytrý",
                             "quick": "Rychlý",
                             "quiet": "Tichý"
+                        }
+                    }
+                }
+            },
+            "fireplace": {
+                "name": "Krb",
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "low": "Nízký",
+                            "medium": "Střední",
+                            "high": "Vysoký",
+                            "flame_only": "Pouze plamen"
                         }
                     }
                 }
