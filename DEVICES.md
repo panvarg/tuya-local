@@ -2,6 +2,7 @@
 
 ### Heaters
 
+- 4CE electric fireplace
 - Advanced Fires 1500 electric fireplace
 - Amantii Bespoke R1-2-AP1 and TRD Lumina fireplaces
 - Amberglo Media Wall fireplace
@@ -186,6 +187,7 @@
 - TroniTechnik Hellnar Klimagerät
 - Trotec PAC-W 2600 SH heat pump
 - TruCool TC1160 air conditioner
+- Turbro Greenland GL14 RV air conditioner
 - Vaco Moby Blue 14 / Arrifana 16 portable heat pump
 - Vivax Cool ACP-12CH35REWI
 - Vivion 300123/4/5 air conditioners
@@ -745,7 +747,7 @@
 - MatSee Plus bidirectional two channel clamp meter (multiple variants)
 - Meterk single phase clamp meter
 - MTY2 energy monitoring circuit breaker
-- Ourtop ATMS100133 energy meter
+- Ourtop ATMS100133 and ATMS100115 energy meters
 - Owon PC341 3 in 16 out clamp energy meter
 - Parkside PG/PMW-300 solar inverter
 - PC311-TY 2 phase power clamp meter
@@ -1124,6 +1126,7 @@ of device.
 - Airrobo P20 vacuum cleaner
 - Blaupunkt XBoost vacuum cleaner
 - Cecotec Conga 1970, X70, Z100 vacuum cleaners
+- eufy RoboVac 35C vacuum cleaner
 - Gadnic AC800 mopping vacuum cleaner
 - Horniture G20, Q6 Pro vacuum cleaners
 - iHome Autoac Nova vacuum cleaner
@@ -1348,6 +1351,7 @@ port and password.
 - Universal remote control with temperature and humidity sensors
 - S11+ IR/RF remote controller
 - Universal remote controller (must match by product id - report yours if not listed and it uses dps 201 and 202 only)
+- WL-IRT remote control with temperature and humidity sensors
 - Woox R7246 remote control with temperature and humidity sensors
 - YET YET6956WTR-B 240-930MHz RF 4 button controller
 
