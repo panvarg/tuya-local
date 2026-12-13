@@ -351,13 +351,13 @@
 - ProWarm Touch Button S series underfloor heating controller
 - Psmart T436 thermostat
 - Rhino King XNW-AC 3-speed, Smart AC, H7 central HVAC thermostats
+- RTI-Tek T2G, T5E-WF thermostats
 - RYRA TYTE-D1 thermostat with energy monitoring
 - Sajun steam room
 - Salcar T9W thermostat _(likely also Tellur TSH02)_
 - Saswell C16 thermostat _(rebadged as Warmme, Klima and others)_
 - Saswell T29UTW thermostat
 - SimPal TY-130 thermostat switch
-- T5E-WF thermostat
 - Tellur thermostat
 - Teploluxe MCS350 thermostat
 - Tervix Pro Line thermostat
@@ -1415,8 +1415,10 @@ port and password.
 - EM3395TY-2 weather station
 - Emax EM3378 Weather Station (selling as Hiper P1 and other rebrands)
 - EPT ultrasonic 3m and TLC2404LS-WL 8m tank level sensor
+- Ergo Control standing desk
 - Eureka ERK-S62 adjustable desk
 - Goldair Platinum SleepSmart electric blanket
+- GoPool/GoPiscine IG1-1515VS pool pump
 - GratKit filament dryer
 - GZAIR radon gas detector
 - Haier Nayun NY-GS-04 combustible gas alarm
@@ -1452,7 +1454,7 @@ port and password.
 - Moes human presence sensor
 - Moes single outlet water timer
 - Moes smart wake up light alarm clock
-- Momcozy white noise machine (2 variants)
+- Momcozy DreamSync and 2 other sound machines
 - Mustool MT15/MT29 air quality box
 - Nedis WIFIPD10WT pill dispenser
 - Nedis WIFISA10CWT air quality monitor
