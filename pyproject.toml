@@ -8,7 +8,7 @@ description = "A Home Assistant integration for local control of Tuya devices."
 version = "0.0.0"
 requires-python = ">=3.14.2"
 dependencies = [
-  "tinytuya~=1.21.2",
+  "tinytuya~=1.22.0",
   "tuya-device-sharing-sdk~=0.2.15"
 ]
 readme = "README.md"
@@ -33,7 +33,7 @@ dev = [
   "levenshtein",
   "PyTurboJPEG~=1.8.0",
   "tuya-device-handlers",
-  "pytest-homeassistant==2026.12.0",
+  "pytest-homeassistant==2026.12.2",
   "pytest",
   "pytest-asyncio",
   "pytest-cov",
